@@ -1615,14 +1615,6 @@ vendor/etc/thermal/thermal_policy_00.conf
 vendor/etc/thermal/thermal_policy_02.conf
 vendor/etc/thermal/thermal_policy_08.conf
 
-# Tne Engine
-vendor/bin/hw/vendor.tne@1.0-service
-vendor/etc/init/tnev.rc
-vendor/lib/libtneclient.so;DISABLE_CHECKELF
-vendor/lib64/libtneclient.so
-vendor/lib64/libtnev.so
-vendor/lib64/vendor.transsion.hardware.tne.tneengine@1.0.so
-
 # Wi-Fi
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/wfd_source_capability.csv
