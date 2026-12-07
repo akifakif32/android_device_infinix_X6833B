@@ -1583,3 +1583,4 @@ vendor/etc/thermal/thermal_policy_08.conf
 # Wi-Fi
 vendor/etc/init/init.wlan_drv.rc
 vendor/etc/wfd_source_capability.csv
+vendor/lib64/libwpa_client.so
