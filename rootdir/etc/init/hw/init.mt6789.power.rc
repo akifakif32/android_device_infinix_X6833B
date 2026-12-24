@@ -94,7 +94,8 @@ on property:sys.boot_completed=1
 
     # Enable ZRAM on boot_complete
     swapon_all /vendor/etc/fstab.mt6789
-    write /proc/sys/vm/swappiness 60
+    write /proc/sys/vm/swappiness 100
+    write /proc/sys/vm/watermark_scale_factor 200
 
     write /sys/devices/platform/soc/11270000.ufshci/clkgate_enable 1
     write /proc/sys/kernel/sched_migration_cost_ns 200000
