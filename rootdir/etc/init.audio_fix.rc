@@ -1,7 +1,7 @@
 service audio_fix /system_ext/bin/audio_fix.sh
     class main
     user root
-    group root system log
+    group root system log media_rw
     disabled
     oneshot
 

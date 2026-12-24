@@ -11,3 +11,9 @@ read_logd(audio_fix)
 
 
 set_prop(audio_fix, system_prop)
+
+# Log of the last cut
+allow audio_fix media_userdir_file:dir search;
+allow audio_fix media_rw_data_file:dir rw_dir_perms;
+allow audio_fix media_rw_data_file:file create_file_perms;
+r_dir_file(audio_fix, proc_asound)
