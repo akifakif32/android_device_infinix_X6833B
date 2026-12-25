@@ -81,6 +81,8 @@ blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/mt6789/lib3a.sensors.color.so', 'vendor/lib64/mt6789/libaaa_ltm.so', 'vendor/lib64/lib3a.ae.pipe.so',
      'vendor/lib64/libSQLiteModule_VER_ALL.so'): blob_fixup()
         .add_needed('liblog.so'),
+    'vendor/lib64/libfsmaudio.so': blob_fixup()
+        .sig_replace('E0 00 00 35 15 00 00 14 E0 07 00 32 E3 E3 00 91 E1 03 18 AA E2 03 19 AA 8C FC FF 97', 'F9 03 00 2A 02 00 00 14 05 00 00 14 E0 03 13 AA C2 FB FF 97 F3 03 1F AA 19 02 00 34'),
     'vendor/lib64/libmnl_mtk.so': blob_fixup()
         .fix_soname()
         .add_needed('libcutils.so'),
